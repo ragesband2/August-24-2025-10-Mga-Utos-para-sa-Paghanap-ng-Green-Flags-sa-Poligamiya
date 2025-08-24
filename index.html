@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Mga Utos para sa Paghanap ng Green Flags sa Poligamiya</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c5aa0;
+            border-bottom: 2px solid #2c5aa0;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .utong {
+            background-color: white;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .utong:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+        
+        .emoji {
+            font-size: 24px;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+        
+        .buod {
+            background-color: #e6f7ff;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: center;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .buod:hover {
+            background-color: #cce7ff;
+        }
+        
+        .pangwakas {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>📜 10 Mga Utos para sa Paghanap ng Green Flags sa Poligamiya 🐟</h1>
+    
+    <div class="utong" data-text="Hahanapin mo ang mga kasama na respetuhan ang mga hangganan at bukas sa komunikasyon tungkol sa mga pangangailangan at inaasahan.">
+        <span class="emoji">1️⃣</span> Respetuhin ang mga Hangganan at Buksan ang Komunikasyon
+    </div>
+    
+    <div class="utong" data-text="Hahanapin mo ang mga kasama na may k成熟 na emosyonal sa halip na mababaliw sa mga pampalataya.">
+        <span class="emoji">2️⃣</span> Pagiging Mature sa Emosyon sa Halip na Mababaliw sa Mga Pampalataya
+    </div>
+    
+    <div class="utong" data-text="Siguraduhing pantay na pamamahagi ng oras, yaman, at pagmamahal sa lahat ng kasama.">
+        <span class="emoji">3️⃣</span> Pantay na Pamamahagi ng mga Kayamanan
+    </div>
+    
+    <div class="utong" data-text="Tiyakin ang pagtupad ng batas at etika sa lahat ng istruktura ng relasyon.">
+        <span class="emoji">4️⃣</span> Pagtupad ng Batas at Etika
+    </div>
+    
+    <div class="utong" data-text="Itaguyod ang tiwala sa pamamagitan ng katapatan at bukas na pakikipag-usap.">
+        <span class="emoji">5️⃣</span> Katapatan at Bukas na Pakikipag-usap
+    </div>
+    
+    <div class="utong" data-text="Dapat mong bigyang-diin ang mga kakayahan sa paglutas ng alitan sa halip na pag-iwas.">
+        <span class="emoji">6️⃣</span> Malusog na Paglutas ng Alitan
+    </div>
+    
+    <div class="utong" data-text="Panatilihin ang indibidwal na identidad habang pinapanatili ang kolektibong harmoniya.">
+        <span class="emoji">7️⃣</span> Indibidwal na Identidad at Kolektibong Harmoniya
+    </div>
+    
+    <div class="utong" data-text="Dapat mong gawin ang sariling pag-aalaga upang mapanatili ang malusog na relasyon nang matagal.">
+        <span class="emoji">8️⃣</span> Sariling Pag-aalaga para sa Matagalang Relasyon
+    </div>
+    
+    <div class="utong" data-text="Itakda ang malinaw na kasunduan tungkol sa mga plano sa hinaharap at mga layunin sa buhay.">
+        <span class="emoji">9️⃣</span> Malinaw na Kasunduan sa Hinaharap
+    </div>
+    
+    <div class="utong" data-text="Palibutan mo ang iyong sarili ng mga suportibong komunidad na nakakaunawa sa dinamikang poliamoroso.">
+        <span class="emoji">🔟</span> Suportibong Komunidad
+    </div>
+    
+    <div class="buod" data-text="Sa pagbubuod: Hahanapin mo ang mga kasama na bukas sa komunikasyon, respetuhan ang mga hangganan, magbahagi ng mga kayamanan nang pantay, tumupad ng batas, itaguyod ang tiwala, lutasin ang mga alitan nang wasto, panatilihin ang indibidwal na identidad, gawin ang sariling pag-aalaga, itakda ang mga plano sa hinaharap, at mayroong suportibong komunidad. Ang mga green flags na ito ay nagpapakita ng sustenableng, mapagrespetong relasyong poligamo kung saan lahat ng partido ay umuunlad.">
+        <span class="emoji">💡</span> Basahin ang Buod
+    </div>
+    
+    <div class="pangwakas">
+        I-click ang anumang emoji upang marinig ang mga mensaheng nagbibigay ng lakas!
+    </div>
+
+    <script>
+        // Inisyalisa ang sintesis ng pananalita
+        const synth = window.speechSynthesis;
+        
+        // Function para sa pagbigkas ng teksto
+        function bigkasin(teksto) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const pagbigkas = new SpeechSynthesisUtterance(teksto);
+            pagbigkas.rate = 0.9; // Bahagyang mas mabagal para mas madaling maintindihan
+            pagbigkas.pitch = 1;
+            pagbigkas.volume = 1;
+            
+            synth.speak(pagbigkas);
+        }
+        
+        // Magdagdag ng mga tagapakinig sa mga utos
+        document.querySelectorAll('.utong').forEach(item => {
+            item.addEventListener('click', () => {
+                const teksto = item.getAttribute('data-text');
+                bigkasin(teksto);
+            });
+        });
+        
+        // Magdagdag ng tagapakinig sa seksyon ng buod
+        document.querySelector('.buod').addEventListener('click', () => {
+            const teksto = document.querySelector('.buod').getAttribute('data-text');
+            bigkasin(teksto);
+        });
+        
+        // Magdagdag ng mga tagapakinig sa mga emoji
+        document.querySelectorAll('.emoji').forEach(emoji => {
+            emoji.addEventListener('click', (event) => {
+                event.stopPropagation(); // Pigilan ang pag-trigger ng elemento ng magulang
+                
+                const mensahe = [
+                    "Wag kang tanga, lumipat ka na!",
+                    "Ang iyong halaga ay hindi sinusukat ng kanilang pansin.",
+                    "Kung hindi nila ikinukuha ka, lumayo ka nang maayos.",
+                    "Ikaw ay nararapat sa sinuman na ika'y irespeto nang pantay.",
+                    "Ang mga red flag ngayon ay maging sakit ng puso bukas.",
+                    "Maniwala ka sa iyong instinct - alam niya kung ano ang tama.",
+                    "Ang pagmamahal sa iyong sarili ay hindi negotiable sa anumang relasyon.",
+                    "Ang malusog na relasyon ay hindi nangangailangan ng pag-sacrifice ng dignidad.",
+                    "Mas mainam na mag-isa kaysa sa masama na kausap.",
+                    "Ang iyong kapayapaan ay mas mahalaga kaysa sa dramang iyon."
+                ];
+                
+                const randomMensahe = mensahe[Math.floor(Math.random() * mensahe.length)];
+                bigkasin(randomMensahe);
+            });
+        });
+    </script>
+</body>
+</html>
